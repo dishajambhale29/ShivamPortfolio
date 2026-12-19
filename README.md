@@ -1,4 +1,4 @@
-# DISHA® — Premium Graphic Designer Portfolio Website
+# Shivam® — Premium Graphic Designer Portfolio Website
 
 A bold, editorial, Creative Brutalist + Minimalist graphic designer portfolio built strictly with **HTML5**, **CSS3**, and **Vanilla JavaScript** — zero frameworks, zero build step, fully responsive from `320px` to `1920px`.
 
