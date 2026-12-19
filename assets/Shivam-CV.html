@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivam — Graphic Designer &amp; UI Designer (CV)</title>
+  <style>
+    :root { --bg: #F7F6F2; --ink: #171717; --lime: #C7FF3D; --orange: #FF7043; --blue: #3155FF; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--ink); padding: 2.5rem 1.25rem; line-height: 1.55; }
+    .sheet { max-width: 820px; margin: 0 auto; background: #fff; border: 2px solid var(--ink); box-shadow: 10px 10px 0 var(--ink); padding: 2.75rem; }
+    .header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; border-bottom: 2px solid var(--ink); padding-bottom: 1.5rem; margin-bottom: 1.75rem; flex-wrap: wrap; }
+    h1 { font-size: 2.5rem; font-weight: 900; letter-spacing: -0.04em; line-height: 0.95; }
+    h1 span { color: var(--blue); }
+    .subtitle { font-weight: 600; margin-top: 0.4rem; color: #444; }
+    .contact { font-family: ui-monospace, monospace; font-size: 0.82rem; text-align: right; }
+    h2 { font-size: 0.82rem; font-family: ui-monospace, monospace; text-transform: uppercase; letter-spacing: 0.1em; background: var(--lime); display: inline-block; padding: 0.25rem 0.65rem; border: 1.5px solid var(--ink); margin: 1.25rem 0 0.85rem; }
+    .item { margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px dashed rgba(23,23,23,.2); }
+    .item:last-child { border-bottom: none; margin-bottom: 0; }
+    .item-head { display: flex; justify-content: space-between; gap: 1rem; font-weight: 700; flex-wrap: wrap; }
+    .meta { font-family: ui-monospace, monospace; font-size: 0.78rem; color: #555; }
+    .pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .pill { border: 1.5px solid var(--ink); padding: 0.25rem 0.65rem; border-radius: 999px; font-size: 0.78rem; font-weight: 600; background: var(--bg); }
+    .print-btn { display: inline-block; margin-bottom: 1.5rem; padding: 0.65rem 1.25rem; background: var(--ink); color: var(--lime); border: 2px solid var(--ink); border-radius: 999px; font-family: ui-monospace, monospace; font-size: 0.8rem; font-weight: 700; cursor: pointer; text-transform: uppercase; }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    @media print { body { background: #fff; padding: 0; } .sheet { border: none; box-shadow: none; padding: 0.5in; } .print-btn { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+    <article class="sheet">
+      <header class="header">
+        <div>
+          <h1>SHIVAM<span>®</span></h1>
+          <p class="subtitle">Graphic Designer &amp; UI/UX Designer</p>
+        </div>
+        <div class="contact">
+          <div>Mumbai, India </div>
+          <div>shivamjambhale@gmail.com</div>
+          <div>WhatsApp: +91 8788807064</div>
+          <div>Available Worldwide</div>
+        </div>
+      </header>
+
+      <section>
+        <h2>Profile</h2>
+        <p>Multidisciplinary graphic designer with 2+ years of experience crafting bold visual identities,  editorial print publications, and conversion-ready digital experiences for ambitious startups and cultural institutions.</p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <div class="item">
+          <div class="item-head"><span>Graphic  &amp; UI / UX Designer</span><span class="meta">2026 - Present</span></div>
+          <div class="meta">IN5n8 SPACES, Mumbai</div>
+          <p>Partnering with DTC founders, cultural biennales, and SaaS teams across India, Europe, and the US on end-to-end branding, packaging, campaign design, and UI/UX systems.</p>
+        </div>
+        <div class="item">
+          <div class="item-head"><span> Graphic Designer</span><span class="meta">2024 — 2026</span></div>
+          <div class="meta">Xcellhost Cloud Service Pvt Ltd, Mumbai</div>
+          <p>Led visual identity pitches, social campaign sprints, and exhibition print production for 15+ consumer and lifestyle brands while mentoring junior designers.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education &amp; Certifications</h2>
+        <div class="item">
+          <div class="item-head"><span>Bachelor of Commerce</span><span class="meta">2023 — 2025</span></div>
+          
+        </div>
+        <div class="item">
+          <div class="item-head"><span>Graphic and UI/UX Design Specialization</span><span class="meta">2025</span></div>
+          
+        </div>
+      </section>
+
+      <section>
+        <h2>Core Skills &amp; Tools</h2>
+        <div class="pills">
+          <span class="pill">Adobe Photoshop</span>
+          <span class="pill">Adobe Illustrator</span>
+          <span class="pill">Adobe InDesign</span>
+          <span class="pill">Figma</span>
+          <span class="pill">Canva</span>
+          <span class="pill">Branding</span>
+          <span class="pill">Social Media Design</span>
+          <span class="pill">Visual Identity</span>
+        </div>
+      </section>
+    </article>
+  </div>
+</body>
+</html>

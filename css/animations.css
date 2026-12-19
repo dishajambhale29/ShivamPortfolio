@@ -1,0 +1,193 @@
+/* ==========================================================================
+   DISHA® — GRAPHIC DESIGNER PORTFOLIO
+   css/animations.css — Keyframes, Scroll Reveals & Reduced Motion
+   ========================================================================== */
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+@keyframes scrollWheel {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translateY(14px);
+    opacity: 0.15;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(var(--float-rot, 0deg));
+  }
+  50% {
+    transform: translateY(-10px) rotate(calc(var(--float-rot, 0deg) + 2deg));
+  }
+}
+
+@keyframes slideUpReveal {
+  from {
+    transform: translateY(108%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes spinButton {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Applied utility animations */
+.spin-slow {
+  animation: spinSlow 22s linear infinite;
+}
+
+.float-gentle {
+  animation: floatGentle 5.5s ease-in-out infinite;
+}
+
+.float-gentle--delay {
+  animation: floatGentle 6.5s ease-in-out 1.2s infinite;
+}
+
+/* Hero staggered intro — triggers after body.is-loaded */
+.hero__word {
+  transform: translateY(105%);
+  opacity: 0;
+}
+
+body.is-loaded .hero__word {
+  animation: slideUpReveal 0.85s var(--ease-out) forwards;
+}
+
+body.is-loaded .hero__line:nth-child(1) .hero__word { animation-delay: 0.06s; }
+body.is-loaded .hero__line:nth-child(2) .hero__word { animation-delay: 0.16s; }
+body.is-loaded .hero__line:nth-child(3) .hero__word { animation-delay: 0.26s; }
+body.is-loaded .hero__line:nth-child(4) .hero__word { animation-delay: 0.36s; }
+
+/* IntersectionObserver Scroll Reveals */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.72s var(--ease-out), transform 0.72s var(--ease-out);
+  will-change: opacity, transform;
+}
+
+[data-reveal="left"] {
+  transform: translateX(-32px);
+}
+
+[data-reveal="right"] {
+  transform: translateX(32px);
+}
+
+[data-reveal="scale"] {
+  transform: scale(0.94);
+}
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+/* Stagger helpers */
+[data-delay="1"] { transition-delay: 80ms; }
+[data-delay="2"] { transition-delay: 160ms; }
+[data-delay="3"] { transition-delay: 240ms; }
+[data-delay="4"] { transition-delay: 320ms; }
+[data-delay="5"] { transition-delay: 400ms; }
+
+/* Detail panel swap fade */
+.process__detail-card.is-swapping {
+  animation: popIn 0.38s var(--ease-out);
+}
+
+/* Loading spinner inside button */
+.btn-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2.5px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  animation: spinButton 0.7s linear infinite;
+}
+
+/* Project card enter animation after filter */
+.project-card.is-entering {
+  animation: popIn 0.42s var(--ease-out) forwards;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  [data-reveal],
+  .hero__word {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .marquee__track {
+    animation: none !important;
+  }
+
+  .custom-cursor {
+    display: none !important;
+  }
+}
