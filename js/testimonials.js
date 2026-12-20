@@ -1,7 +1,4 @@
-/* ==========================================================================
-   DISHA® — GRAPHIC DESIGNER PORTFOLIO
-   js/testimonials.js — Interactive Testimonial Slider (Arrows, Dots, Swipe)
-   ========================================================================== */
+
 
 (function () {
   'use strict';

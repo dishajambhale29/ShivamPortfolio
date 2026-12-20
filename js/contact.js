@@ -3,12 +3,6 @@
 (function () {
   'use strict';
 
-  /* ========================================================================
-     SINGLE CONFIGURATION OBJECT — EDIT YOUR REAL CONTACT DETAILS HERE
-     ------------------------------------------------------------------------
-     whatsappNumber: Country code + number ONLY (NO '+' symbol, NO spaces).
-                     Example for India (+91 98765 43210): '919876543210'
-     ======================================================================== */
   const CONTACT_CONFIG = {
     whatsappNumber: '918788807064',
     designerEmail: 'shivamjambhale@gmail.com',
