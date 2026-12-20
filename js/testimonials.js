@@ -27,16 +27,7 @@
       quote:
         'Rarely do you find a designer who pairs raw editorial boldness with razor-sharp production discipline. Every poster, wayfinding totem, and catalog spread came back press-ready and unforgettable.'
     },
-    {
-      initials: 'AK',
-      avatarClass: 'testimonial-slide__avatar--orange',
-      name: 'Arjun Kapoor',
-      role: 'Head of Product, TEMPO Labs',
-      project: 'UI/UX & Design System',
-      rating: 5,
-      quote:
-        'Working with Disha felt like adding an entire brand studio to our product team. She built a joyful visual language and Figma component system that cut our engineering handoff time in half.'
-    },
+   
     {
       initials: 'SC',
       avatarClass: 'testimonial-slide__avatar--dark',
