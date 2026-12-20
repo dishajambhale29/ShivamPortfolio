@@ -21,7 +21,7 @@ Typography pairs **Syne** (bold brutalist display), **Instrument Serif** (editor
 Protfoliowebsite/
 ├── index.html                  # Semantic single-page portfolio with all 11 sections
 ├── assets/
-│   ├── Disha-CV.html           # Print/Save-as-PDF styled downloadable CV
+│   ├── Shivam-CV.html           # Print/Save-as-PDF styled downloadable CV
 │   ├── images/                 # Bespoke studio photography & project mockups
 │   ├── icons/                  # Reserved for optional custom icon assets
 │   └── fonts/                  # Reserved for optional self-hosted font files
@@ -54,17 +54,7 @@ Protfoliowebsite/
 
 Open `js/contact.js` and edit **one single configuration object** at the top of the file:
 
-```js
-const CONTACT_CONFIG = {
-  whatsappNumber: '919876543210', // Country code + number ONLY (no '+' or spaces)
-  designerEmail: 'hello@dishastudio.design',
-  designerName: 'Disha'
-};
 ```
-
-### Important Note on WhatsApp Delivery
-
-Because this is a **frontend-only** website (pure HTML, CSS, and JavaScript), submitting the contact form uses WhatsApp Click-to-Chat (`https://wa.me/<NUMBER>?text=<ENCODED_MESSAGE>`):
 
 1. It validates all fields inline (name, email format, 10–15 digit phone, service, budget, message).
 2. It opens WhatsApp Web or Mobile with your inquiry pre-filled.
