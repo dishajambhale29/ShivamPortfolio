@@ -45,35 +45,36 @@
       impact: 'Designed to highlight traditional craftsmanship through a premium advertising aesthetic'
     },
 
-    {
-      id: 'office-design-trap',
-      title: 'The Office Design Trap',
-      category: 'Book Cover Design',
-      badgeClass: 'project-card__cat--blue',
-      layoutClass: 'project-card--half',
-      mediaClass: 'project-card__media--portrait',
-      year: '2026',
-      client: 'Ar. Pankaj Lad',
-      role: 'Book Cover Design & Typography',
-      tools: 'Photoshop, Illustrator',
-      shortDesc:
-        'A professional business book cover featuring bold typography, minimalist composition, and a strong author portrait.',
-      image: 'assets/images/project-office.jpg',
-      alt: 'The Office Design Trap business book cover',
-      challenge:
-        'Designing a professional book cover that communicates business growth, workplace transformation, and the author’s professional identity.',
-      solution:
-        'Used oversized typography, a muted olive-grey background, strong visual hierarchy, and a prominent author portrait to create a clean and impactful editorial design.',
-      deliverables: [
-        'Front Cover Design',
-        'Typography Layout',
-        'Author Image Composition',
-        'Colour Selection',
-        'Print-ready Artwork'
-      ],
-      palette: ['#898675', '#171717', '#F5F2E5', '#666666'],
-      impact: 'Created a bold and professional editorial cover presentation'
-    },
+    
+{
+  id: 'the-risk-algorithm',
+  title: 'The Risk Algorithm',
+  category: 'Book Cover Design',
+  badgeClass: 'project-card__cat--orange',
+  layoutClass: 'project-card--narrow',
+  year: '2026',
+  client: 'Dr. Abd Shaha',
+  role: 'Book Cover Design & Typography',
+  tools: 'Photoshop, Illustrator',
+  shortDesc:
+    'A bold financial book cover exploring the world of market uncertainty, cryptocurrency, and investment strategies through powerful typography and dark financial imagery.',
+  image: 'assets/images/project-risk-algorithm.jpg',
+  alt: 'The Risk Algorithm book cover featuring financial market charts, cryptocurrency coins, and bold golden typography',
+  challenge:
+    'Creating a visually compelling book cover that communicates financial uncertainty, market risks, and profit strategies while maintaining a strong professional editorial identity.',
+  solution:
+    'Combined a dark stock market background, cryptocurrency imagery, bold golden typography, and a clean text hierarchy to create a modern and impactful financial book cover.',
+  deliverables: [
+    'Front Book Cover Design',
+    'Typography & Layout Design',
+    'Financial Image Composition',
+    'Colour & Visual Direction',
+    'Print-ready Artwork'
+  ],
+  palette: ['#080A0B', '#FFC45C', '#FFFFFF', '#59452B'],
+  impact:
+    'Created a bold financial editorial cover highlighting the relationship between market risk and profitability'
+},
 
     {
       id: 'christmas-greetings',
